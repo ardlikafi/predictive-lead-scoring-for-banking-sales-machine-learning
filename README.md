@@ -97,8 +97,8 @@ Untuk menjalankan eksperimen ini di mesin lokal Anda:
 
 1.  **Clone Repository**
     ```bash
-    git clone https://github.com/username-anda/repo-name.git
-    cd repo-name
+    git clone https://github.com/ardlikafi/predictive-lead-scoring-for-banking-sales-machine-learning.git
+    cd predictive-lead-scoring-for-banking-sales-machine-learning
     ```
 
 2.  **Install Requirements**
